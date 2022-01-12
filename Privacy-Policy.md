@@ -2,7 +2,7 @@
 	<section>
 		<div class="en section_container" section-language="en">
 			<div id="md_en" data-target="out_en" class="agreement_md"><h1>Privacy Policy</h1>
-				<p>Last updated: March 17, 2021</p>
+				<p>Last updated: January 12, 2022</p>
 				<p>This Privacy Policy describes Our policies and procedures on the collection, use and disclosure
 				   of Your information when You use the Service and tells You about Your privacy rights and how the
 				   law protects You.</p>
@@ -311,17 +311,6 @@
 				   Policy.</p>
 				<p>You are advised to review this Privacy Policy periodically for any changes. Changes to this
 				   Privacy Policy are effective when they are posted on this page.</p>
-				<h1>Contact Us</h1>
-				<p>If you have any questions about this Privacy Policy, You can contact us:</p>
-				<ul>
-					<li>
-						<p>By visiting this page on our website:
-							<a href="https://zippymeals.com/contact" rel="external nofollow noopener"
-							   target="_blank">Contact Us
-							</a>
-						</p>
-					</li>
-				</ul>
 			</div>
 			<div id="out_en" class="agreement_output"></div>
 		</div>
