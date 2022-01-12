@@ -1,7 +1,7 @@
 <div class="page">
 	<section>
 		<div class="en section_container" section-language="en">
-			<div id="md_en" data-target="out_en" class="agreement_md"><h1>Privacy Policy</h1>
+			<div id="md_en" data-target="out_en" class="agreement_md">
 				<p>Last updated: January 12, 2022</p>
 				<p>This Privacy Policy describes Our policies and procedures on the collection, use and disclosure
 				   of Your information when You use the Service and tells You about Your privacy rights and how the
